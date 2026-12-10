@@ -11,6 +11,7 @@ I'm learning C, HTML, and Python.
 - **[Apple-electrocution-bootanimation-pixel](https://github.com/axy0n-qli/Apple-electrocution-bootanimation)**
 - **[SudoDroid](https://github.com/axy0n-qli/SudoDroid)**
 - **[BadBuilder-linux](https://github.com/axy0n-qli/BadBuilder-linux)**
+- **[Linux for Microsoft Lumia 550](https://github.com/axy0n-qli/linux-microsoft-lumia-550)**
 
 <!--
 **axy0n-qli/axy0n-qli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
